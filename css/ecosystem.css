@@ -1,0 +1,74 @@
+/* =====================================================
+   ECOSYSTEM — AI domain cards and stats
+   ===================================================== */
+
+.ecosystem {
+  display: grid; grid-template-columns: repeat(12, 1fr);
+  gap: 18px;
+  position: relative;
+}
+.eco-card {
+  grid-column: span 4;
+  position: relative;
+  padding: 28px 24px;
+  min-height: 220px;
+  background: linear-gradient(135deg, rgba(10,16,36,.6), rgba(5,8,21,.6));
+  border: 1px solid rgba(0,229,255,.15);
+  backdrop-filter: blur(10px);
+  transition: transform .4s cubic-bezier(.2,.8,.2,1), border-color .3s, box-shadow .4s;
+  overflow: hidden;
+}
+.eco-card::before {
+  content:''; position:absolute; inset:0;
+  background: radial-gradient(circle at var(--mx,50%) var(--my,50%), rgba(0,229,255,.18), transparent 50%);
+  opacity: 0; transition: opacity .3s;
+  pointer-events: none;
+}
+.eco-card:hover { transform: translateY(-6px); border-color: var(--cyan); box-shadow: 0 30px 80px -20px rgba(0,229,255,.3); }
+.eco-card:hover::before { opacity: 1; }
+.eco-card .icon {
+  width: 44px; height: 44px;
+  display: flex; align-items: center; justify-content: center;
+  border: 1px solid var(--cyan); margin-bottom: 22px;
+  position: relative;
+  background: rgba(0,229,255,.05);
+}
+.eco-card .icon svg { width: 22px; height: 22px; }
+.eco-card h3 {
+  font-family: var(--display); font-weight: 600; font-size: 18px;
+  letter-spacing: .15em; text-transform: uppercase;
+  color: var(--ink); margin-bottom: 12px;
+}
+.eco-card p {
+  font-family: var(--serif); font-style: italic; font-weight: 300;
+  font-size: 15px; line-height: 1.5; color: #a8b8d0;
+}
+.eco-card .meta {
+  position: absolute; top: 22px; right: 22px;
+  font-size: 9px; letter-spacing: .25em; color: var(--cyan);
+  text-transform: uppercase;
+}
+.eco-card .stat {
+  position: absolute; bottom: 22px; right: 24px;
+  font-family: var(--display); font-weight: 700; font-size: 14px;
+  color: var(--cyan); letter-spacing: .1em;
+}
+
+/* ---------- ECOSYSTEM STATS BAR ---------- */
+.eco-stats {
+  margin-top: 80px;
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px;
+  border-top: 1px solid rgba(0,229,255,.18);
+  border-bottom: 1px solid rgba(0,229,255,.18);
+  padding: 36px 0;
+}
+.eco-stat .num {
+  font-family: var(--display); font-weight: 800;
+  font-size: clamp(36px, 4.5vw, 64px); color: var(--ink);
+  line-height: 1; letter-spacing: -.02em;
+}
+.eco-stat .num .unit { color: var(--cyan); font-size: .55em; margin-left: 4px; }
+.eco-stat .lbl {
+  margin-top: 10px; font-size: 10px; letter-spacing: .3em;
+  color: var(--dim); text-transform: uppercase;
+}

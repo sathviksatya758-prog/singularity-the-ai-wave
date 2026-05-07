@@ -1,0 +1,27 @@
+/* =====================================================
+   CURSOR — custom cursor dot and ring
+   ===================================================== */
+
+.cursor {
+  position: fixed; top: 0; left: 0; pointer-events: none; z-index: 9999;
+  mix-blend-mode: screen;
+}
+.cursor-dot {
+  width: 6px; height: 6px; border-radius: 50%;
+  background: var(--cyan);
+  box-shadow: 0 0 12px var(--cyan), 0 0 24px var(--cyan);
+  transform: translate(-50%, -50%);
+  transition: width .2s, height .2s, background .2s;
+}
+.cursor-ring {
+  position: fixed; top: 0; left: 0; pointer-events: none; z-index: 9998;
+  width: 38px; height: 38px; border: 1px solid rgba(0,229,255,.5);
+  border-radius: 50%; transform: translate(-50%, -50%);
+  transition: transform .3s ease, border-color .2s, width .3s, height .3s;
+  mix-blend-mode: screen;
+}
+.cursor-ring::before, .cursor-ring::after {
+  content:''; position:absolute; background: rgba(0,229,255,.7);
+}
+.cursor-ring::before { top: -3px; left: 50%; width: 1px; height: 6px; transform: translateX(-50%); }
+.cursor-ring::after  { bottom: -3px; left: 50%; width: 1px; height: 6px; transform: translateX(-50%); }

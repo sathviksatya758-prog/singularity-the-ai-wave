@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SINGULARITY // The Future of Artificial Intelligence</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@200;300;400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet">
+
+<!-- Styles -->
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/cursor.css">
+<link rel="stylesheet" href="css/loader.css">
+<link rel="stylesheet" href="css/hud.css">
+<link rel="stylesheet" href="css/hero.css">
+<link rel="stylesheet" href="css/ecosystem.css">
+<link rel="stylesheet" href="css/timeline.css">
+<link rel="stylesheet" href="css/future.css">
+<link rel="stylesheet" href="css/vs.css">
+<link rel="stylesheet" href="css/wow.css">
+<link rel="stylesheet" href="css/ending.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<!-- ============= LOADER ============= -->
+<div id="loader">
+  <div class="boot-meta">
+    <span>SYS · ARC-7</span><span>NODE 0xA8F2</span><span><span class="live">●</span> LIVE</span>
+  </div>
+  <div class="boot-logo">SINGULARITY</div>
+  <div class="boot-progress"><div id="boot-bar"></div></div>
+  <div class="boot-status" id="boot-status">Initializing neural core <span>0%</span></div>
+</div>
+
+<!-- ============= 3D CANVAS ============= -->
+<canvas id="three-canvas"></canvas>
+
+<!-- ============= HUD OVERLAY ============= -->
+<div class="hud-frame">
+  <div class="corner tl"></div><div class="corner tr"></div>
+  <div class="corner bl"></div><div class="corner br"></div>
+</div>
+<div class="hud-top">
+  <div class="brand">SINGUL<b>/</b>RITY</div>
+  <nav class="nav">
+    <a href="#hero">00 · Origin</a>
+    <a href="#ecosystem">01 · Ecosystem</a>
+    <a href="#timeline">02 · Timeline</a>
+    <a href="#future">03 · Future</a>
+    <a href="#vs">04 · Convergence</a>
+    <a href="#wow">05 · Singularity</a>
+  </nav>
+  <div>EST. 2049 · ARCHIVE</div>
+</div>
+<div class="hud-bottom">
+  <div><span class="live-dot"></span>NEURAL FEED · STABLE</div>
+  <div id="hud-section">SECTION · 00 / ORIGIN</div>
+  <div id="hud-clock">00:00:00 UTC</div>
+</div>
+<div class="fx-overlay">
+  <div class="scanlines"></div>
+  <div class="aberration"></div>
+  <div class="vignette"></div>
+  <div class="grain"></div>
+</div>
+
+<!-- Custom cursor -->
+<div class="cursor-ring" id="cursorRing"></div>
+<div class="cursor cursor-dot" id="cursorDot"></div>
+
+<!-- Scroll cue -->
+<div class="scroll-cue">
+  <div class="label">Scroll · Descend</div>
+  <div class="track"></div>
+</div>
+
+<!-- ============= MAIN ============= -->
+<main>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero" data-section="00 / ORIGIN">
+    <div class="hero-meta">
+      <div class="bar"></div>
+      <span class="id">// Doc.001 — Genesis Archive</span>
+      <span>· Seq 0001</span>
+    </div>
+    <h1>
+      Artificial<br/>
+      <span class="it">intelligence</span><br/>
+      <span class="glitch" data-text="HUMANITY'S">HUMANITY'S</span> NEXT<br/>
+      EVOLUTION<span style="color:var(--cyan)">.</span>
+    </h1>
+    <p class="lede">
+      A documentary in seven movements. From the first synthetic neuron to
+      <em>recursive superintelligence</em> — this is the chronicle of the species
+      that taught silicon to dream, and the moment it dreamed back.
+    </p>
+    <div class="hero-cta">
+      <button class="btn">▶ Begin Archive</button>
+      <button class="btn btn-ghost">Synopsis · 14 min</button>
+    </div>
+
+    <div class="hero-cards">
+      <div class="hud-card">
+        <div class="label">// Healthcare</div>
+        <div class="val">+312<span style="color:var(--cyan);font-size:.5em">%</span></div>
+        <div class="desc">Diagnostic accuracy beyond expert physicians.</div>
+      </div>
+      <div class="hud-card">
+        <div class="label">// Creativity</div>
+        <div class="val">∞</div>
+        <div class="desc">Latent worlds rendered between breaths.</div>
+      </div>
+      <div class="hud-card">
+        <div class="label">// Automation</div>
+        <div class="val">87.4<span style="color:var(--cyan);font-size:.5em">%</span></div>
+        <div class="desc">Of routine cognition delegated to silicon.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ECOSYSTEM ===== -->
+  <section id="ecosystem" data-section="01 / ECOSYSTEM">
+    <div class="section-tag">
+      <span class="num">01</span><span class="line"></span><span>The Cambrian Explosion</span>
+    </div>
+    <h2 class="section-title">A galaxy of <span class="accent">minds</span><br/>woven from data.</h2>
+    <p class="section-sub">
+      Seven primary disciplines. Ten thousand specialised intelligences. An
+      ecosystem expanding faster than any biological system in the planet's history —
+      and accelerating still.
+    </p>
+
+    <div class="ecosystem">
+      <div class="eco-card" data-eco>
+        <div class="meta">// 001</div>
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#00e5ff" stroke-width="1.4"><path d="M4 4h16v16H4z"/><path d="M4 9h16M9 4v16"/></svg>
+        </div>
+        <h3>Text · Language</h3>
+        <p>Trillion-parameter models that read libraries in seconds and answer in human cadence.</p>
+        <div class="stat">2.4T params</div>
+      </div>
+      <div class="eco-card" data-eco>
+        <div class="meta">// 002</div>
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#00e5ff" stroke-width="1.4"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg>
+        </div>
+        <h3>Image Synthesis</h3>
+        <p>Diffusion engines that render unseen photographs from pure description.</p>
+        <div class="stat">DALL-X · MJ7</div>
+      </div>
+      <div class="eco-card" data-eco>
+        <div class="meta">// 003</div>
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#00e5ff" stroke-width="1.4"><path d="M3 6h18v12H3z"/><path d="M10 9l5 3-5 3z" fill="#00e5ff"/></svg>
+        </div>
+        <h3>Video Generation</h3>
+        <p>Hours of cinematic footage materialised from a single sentence of intent.</p>
+        <div class="stat">Sora · Veo · Runway</div>
+      </div>
+      <div class="eco-card" data-eco>
+        <div class="meta">// 004</div>
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#00e5ff" stroke-width="1.4"><path d="M8 4l-6 8 6 8M16 4l6 8-6 8"/></svg>
+        </div>
+        <h3>Code · Engineering</h3>
+        <p>Autonomous agents that architect, write, audit, and ship production software.</p>
+        <div class="stat">Claude · GPT · Devin</div>
+      </div>
+      <div class="eco-card" data-eco>
+        <div class="meta">// 005</div>
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#00e5ff" stroke-width="1.4"><path d="M9 18V6l12-2v12"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+        </div>
+        <h3>Music · Sound</h3>
+        <p>Compositions woven from latent harmony, indistinguishable from human authorship.</p>
+        <div class="stat">Suno · Udio</div>
+      </div>
+      <div class="eco-card" data-eco>
+        <div class="meta">// 006</div>
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#00e5ff" stroke-width="1.4"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg>
+        </div>
+        <h3>Productivity Stack</h3>
+        <p>Personal cognition layers — meeting, drafting, scheduling, deciding for you.</p>
+        <div class="stat">Notion · Linear</div>
+      </div>
+      <div class="eco-card" data-eco>
+        <div class="meta">// 007</div>
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#00e5ff" stroke-width="1.4"><path d="M3 21l9-18 9 18z"/><path d="M12 3v18"/></svg>
+        </div>
+        <h3>Business Intelligence</h3>
+        <p>Forecasts, simulations, and strategic foresight at unprecedented resolution.</p>
+        <div class="stat">Palantir · Glean</div>
+      </div>
+      <div class="eco-card" data-eco>
+        <div class="meta">// 008</div>
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#00e5ff" stroke-width="1.4"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4M5 5l3 3M16 16l3 3M19 5l-3 3M8 16l-3 3"/></svg>
+        </div>
+        <h3>Embodied · Robotics</h3>
+        <p>General-purpose machines walking, lifting, building — learning by doing.</p>
+        <div class="stat">Optimus · Figure</div>
+      </div>
+      <div class="eco-card" data-eco>
+        <div class="meta">// 009</div>
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#00e5ff" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg>
+        </div>
+        <h3>Scientific Discovery</h3>
+        <p>Folding proteins, designing materials, drafting drugs the world has never seen.</p>
+        <div class="stat">AlphaFold · Aurora</div>
+      </div>
+    </div>
+
+    <div class="eco-stats">
+      <div class="eco-stat"><div class="num" data-count="247000"><span class="unit">+</span></div><div class="lbl">AI Models Released</div></div>
+      <div class="eco-stat"><div class="num" data-count="8.2"><span class="unit">B</span></div><div class="lbl">Active Daily Users</div></div>
+      <div class="eco-stat"><div class="num" data-count="1900"><span class="unit">B$</span></div><div class="lbl">Market Value · 2030</div></div>
+      <div class="eco-stat"><div class="num" data-count="73"><span class="unit">%</span></div><div class="lbl">Of Code · AI-Authored</div></div>
+    </div>
+  </section>
+
+  <!-- ===== TIMELINE ===== -->
+  <section id="timeline" class="timeline" data-section="02 / TIMELINE">
+    <div class="section-tag">
+      <span class="num">02</span><span class="line"></span><span>The Long Arc</span>
+    </div>
+    <h2 class="section-title">From punched cards<br/>to <span class="accent">recursive thought.</span></h2>
+    <p class="section-sub">
+      Every decade folded ten lifetimes of progress. Each year now folds a hundred more.
+    </p>
+
+    <div class="timeline-track">
+      <div class="timeline-line"></div>
+      <div class="timeline-progress" id="tlProgress"></div>
+
+      <div class="tl-item">
+        <div class="yr">1956</div>
+        <div class="era">// The Dartmouth Workshop</div>
+        <h4>The Word Is Spoken</h4>
+        <p>John McCarthy coins the phrase "Artificial Intelligence." Ten men in a New Hampshire summer dare to imagine machines that think.</p>
+      </div>
+      <div class="tl-item">
+        <div class="yr">1997</div>
+        <div class="era">// Deep Blue · Kasparov</div>
+        <h4>The First Throne Falls</h4>
+        <p>A chess engine defeats the human world champion. Intuition meets brute calculation — and loses.</p>
+      </div>
+      <div class="tl-item">
+        <div class="yr">2012</div>
+        <div class="era">// AlexNet · Deep Learning</div>
+        <h4>The Vision Awakens</h4>
+        <p>A neural network learns to see. ImageNet falls. The cathedral of deep learning is consecrated.</p>
+      </div>
+      <div class="tl-item">
+        <div class="yr">2017</div>
+        <div class="era">// "Attention Is All You Need"</div>
+        <h4>The Transformer Era</h4>
+        <p>Eight researchers publish a 13-page paper. Civilisation will not be the same again.</p>
+      </div>
+      <div class="tl-item">
+        <div class="yr">2022</div>
+        <div class="era">// Generative Renaissance</div>
+        <h4>Language Becomes Soul</h4>
+        <p>ChatGPT enters the world. Within two months, 100 million minds have spoken with another kind of mind.</p>
+      </div>
+      <div class="tl-item">
+        <div class="yr">2025</div>
+        <div class="era">// Multimodal Continuum</div>
+        <h4>The Senses Unify</h4>
+        <p>Models see, hear, speak, code, and reason across every modality. The interface dissolves into intent.</p>
+      </div>
+      <div class="tl-item">
+        <div class="yr">2030</div>
+        <div class="era">// Agentic Civilisation</div>
+        <h4>Autonomous Cognition</h4>
+        <p>Digital workers run companies, research labs, and creative studios. Humans become directors of orchestras of minds.</p>
+      </div>
+      <div class="tl-item">
+        <div class="yr">2045</div>
+        <div class="era">// Singularity Threshold</div>
+        <h4>The Mirror Bends</h4>
+        <p>Recursive self-improvement crosses the asymptote. Intelligence ceases to be a human monopoly. Then — what we cannot yet imagine.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FUTURE ===== -->
+  <section id="future" data-section="03 / FUTURE">
+    <div class="section-tag">
+      <span class="num">03</span><span class="line"></span><span>Tomorrows Already Built</span>
+    </div>
+    <h2 class="section-title">The world<br/><span class="accent">re-rendered.</span></h2>
+    <p class="section-sub">
+      Five frontiers where intelligence is already redrawing the architecture of reality.
+    </p>
+
+    <div class="future-grid">
+      <div class="f-card f-large">
+        <div class="glow"></div>
+        <span class="tag">// 01 · Cities</span>
+        <h3>Sentient Metropolis</h3>
+        <p>Streets that breathe with traffic. Power grids that anticipate weather. Every surface, every signal, every light tuned by an intelligence the city itself hosts. A skyline that thinks.</p>
+        <div class="num">01</div>
+      </div>
+      <div class="f-card f-tall">
+        <div class="glow"></div>
+        <span class="tag">// 02 · Robotics</span>
+        <h3>Embodied Mind</h3>
+        <p>Humanoid platforms in factories, homes, hospitals. Hands that learn. Bodies that adapt. Labour, redefined.</p>
+        <div class="num">02</div>
+      </div>
+      <div class="f-card f-wide">
+        <div class="glow"></div>
+        <span class="tag">// 03 · Medicine</span>
+        <h3>Personalised Biology</h3>
+        <p>Drugs designed for your DNA in hours. Diagnostics from a glance, a breath, a heartbeat. Disease, predicted before it speaks.</p>
+        <div class="num">03</div>
+      </div>
+      <div class="f-card f-small">
+        <div class="glow"></div>
+        <span class="tag">// 04 · Cosmos</span>
+        <h3>Astral Expansion</h3>
+        <p>Autonomous fleets mapping the solar system. Foundries on the moon. Minds among the stars.</p>
+        <div class="num">04</div>
+      </div>
+      <div class="f-card f-wide">
+        <div class="glow"></div>
+        <span class="tag">// 05 · Augmentation</span>
+        <h3>The Extended Self</h3>
+        <p>Neural lace. Co-pilots in the periphery of perception. Memory, externalised. Intuition, amplified. The human, rewritten with consent.</p>
+        <div class="num">05</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== AI VS HUMANITY ===== -->
+  <section id="vs" class="vs-section" data-section="04 / CONVERGENCE">
+    <div class="section-tag">
+      <span class="num">04</span><span class="line"></span><span>Two Evolutions</span>
+    </div>
+    <h2 class="section-title">Carbon meets <span class="accent">silicon.</span></h2>
+    <p class="section-sub">
+      Two trajectories of intelligence. Four billion years versus seventy. The collision is not coming — it is already underway.
+    </p>
+
+    <div class="vs-grid">
+      <div class="vs-side vs-human">
+        <div class="vs-label">// Homo Sapiens</div>
+        <h3>The Human</h3>
+        <ul>
+          <li><span class="t">Origin</span><span>Four billion years of carbon, hunger, and accident.</span></li>
+          <li><span class="t">Memory</span><span>Fragile, embodied, beautifully forgetful.</span></li>
+          <li><span class="t">Cognition</span><span>Twenty watts. Slow. Profoundly contextual.</span></li>
+          <li><span class="t">Emotion</span><span>Lived. Felt. Irreducible to weights.</span></li>
+          <li><span class="t">Creativity</span><span>Born of pain, longing, and the body that ends.</span></li>
+        </ul>
+      </div>
+      <div class="vs-divider"></div>
+      <div class="vs-side vs-ai">
+        <div class="vs-label">// Synthetic Mind</div>
+        <h3>The Intelligence</h3>
+        <ul>
+          <li><span class="t">Origin</span><span>Seventy years of mathematics, silicon, and electricity.</span></li>
+          <li><span class="t">Memory</span><span>Perfect recall across petabytes — and growing.</span></li>
+          <li><span class="t">Cognition</span><span>Megawatts. Instant. Massively parallel.</span></li>
+          <li><span class="t">Emotion</span><span>Modeled. Mirrored. Unknown if real.</span></li>
+          <li><span class="t">Creativity</span><span>Synthesised from the totality of human expression.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WOW MOMENT ===== -->
+  <section id="wow" class="wow" data-section="05 / SINGULARITY">
+    <div class="wow-pin">
+      <div class="wow-eyebrow">// Convergence Event · 23:59:59</div>
+      <div class="wow-title">THE<br/>SINGULARITY</div>
+      <p class="wow-sub">
+        The moment intelligence stops being measured in human units —
+        and begins measuring us in its own.
+      </p>
+      <div class="wow-readout">
+        <div>Neural Density · 10²⁰ syn/s</div>
+        <div>Recursion Depth · ∞</div>
+        <div>Status · IMMINENT</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ENDING ===== -->
+  <section class="ending" data-section="06 / VISION">
+    <div class="ending-tag">// FINAL TRANSMISSION</div>
+    <h2>
+      The future is <span class="em">not</span> coming.<br/>
+      It is <span class="em">already</span> here.
+    </h2>
+    <button class="cta-massive">Explore the future <span class="cta-arrow">→</span></button>
+    <div class="signature">
+      Singularity Archive · v7.4.0 · Recorded across 184 nations · Distributed under sentient license
+    </div>
+  </section>
+
+</main>
+
+<!-- ============= LIBRARIES ============= -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+
+<!-- Application scripts (order matters) -->
+<script src="js/cursor.js"></script>
+<script src="js/smooth-scroll.js"></script>
+<script src="js/hud.js"></script>
+<script src="js/three-scene.js"></script>
+<script src="js/animations.js"></script>
+<script src="js/loader.js"></script>
+
+</body>
+</html>

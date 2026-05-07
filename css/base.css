@@ -1,0 +1,71 @@
+/* =====================================================
+   BASE — CSS variables, reset, layout, shared headers
+   ===================================================== */
+
+:root {
+  --bg: #02030a;
+  --bg-2: #050715;
+  --ink: #e8f4ff;
+  --dim: #5a6a85;
+  --cyan: #00e5ff;
+  --blue: #4d8cff;
+  --violet: #a855f7;
+  --magenta: #ff2d92;
+  --red: #ff3344;
+  --gold: #ffd27a;
+  --grid: rgba(0, 229, 255, 0.08);
+  --hud: rgba(0, 229, 255, 0.6);
+  --display: 'Orbitron', sans-serif;
+  --mono: 'JetBrains Mono', monospace;
+  --serif: 'Cormorant Garamond', serif;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--mono);
+  overflow-x: hidden;
+  cursor: none;
+  -webkit-font-smoothing: antialiased;
+}
+body { min-height: 100vh; }
+
+/* ---------- LAYOUT ---------- */
+main { position: relative; z-index: 10; }
+section { position: relative; min-height: 100vh; padding: 120px 6vw; }
+
+/* ---------- SHARED KEYFRAME ---------- */
+@keyframes blink { 50% { opacity: 0; } }
+
+/* ---------- SECTION HEADERS (shared across all sections) ---------- */
+.section-tag {
+  display: flex; align-items: center; gap: 14px;
+  font-size: 10px; letter-spacing: .4em; color: var(--cyan);
+  text-transform: uppercase; margin-bottom: 22px;
+}
+.section-tag .num {
+  font-family: var(--display); font-weight: 700; color: var(--cyan);
+  border: 1px solid var(--cyan); padding: 4px 10px; font-size: 10px;
+  background: rgba(0,229,255,.06);
+}
+.section-tag .line { flex: 0 0 80px; height: 1px; background: var(--cyan); opacity: .5; }
+
+.section-title {
+  font-family: var(--display); font-weight: 700;
+  font-size: clamp(36px, 6vw, 92px);
+  line-height: .95; letter-spacing: -0.01em;
+  text-transform: uppercase; color: var(--ink);
+  margin-bottom: 24px;
+}
+.section-title .accent {
+  font-family: var(--serif); font-style: italic; font-weight: 300;
+  background: linear-gradient(180deg, #fff, var(--cyan));
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  text-transform: none;
+}
+.section-sub {
+  font-family: var(--serif); font-style: italic; font-weight: 300;
+  font-size: clamp(16px, 1.4vw, 20px); color: #b8c5db;
+  max-width: 680px; line-height: 1.5; margin-bottom: 60px;
+}

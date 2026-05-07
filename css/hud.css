@@ -1,0 +1,114 @@
+/* =====================================================
+   HUD — overlay frame, top/bottom bars, fx overlays, scroll cue
+   ===================================================== */
+
+/* ---------- THREE BACKGROUND CANVAS ---------- */
+#three-canvas {
+  position: fixed; inset: 0; z-index: 0;
+  pointer-events: none;
+}
+
+/* ---------- GLOBAL HUD OVERLAY ---------- */
+.hud-frame {
+  position: fixed; inset: 0; pointer-events: none; z-index: 50;
+  mix-blend-mode: screen;
+}
+.hud-frame .corner {
+  position: absolute; width: 26px; height: 26px;
+  border: 1px solid var(--hud);
+  opacity: .55;
+}
+.hud-frame .tl { top: 18px; left: 18px; border-right: none; border-bottom: none; }
+.hud-frame .tr { top: 18px; right: 18px; border-left: none; border-bottom: none; }
+.hud-frame .bl { bottom: 18px; left: 18px; border-right: none; border-top: none; }
+.hud-frame .br { bottom: 18px; right: 18px; border-left: none; border-top: none; }
+
+.hud-top, .hud-bottom {
+  position: fixed; left: 0; right: 0; z-index: 60;
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 16px 26px;
+  font-family: var(--mono); font-size: 10px;
+  color: var(--dim); letter-spacing: .3em; text-transform: uppercase;
+  pointer-events: none;
+}
+.hud-top { top: 0; }
+.hud-bottom { bottom: 0; }
+.hud-top .brand {
+  font-family: var(--display); font-weight: 700; font-size: 13px;
+  color: var(--ink); letter-spacing: .5em;
+}
+.hud-top .brand b { color: var(--cyan); }
+.hud-top .nav { display: flex; gap: 26px; pointer-events: auto; }
+.hud-top .nav a {
+  color: var(--dim); text-decoration: none; transition: color .2s;
+  font-size: 10px; letter-spacing: .3em;
+}
+.hud-top .nav a:hover { color: var(--cyan); text-shadow: 0 0 8px var(--cyan); }
+.hud-bottom .live-dot {
+  display: inline-block; width: 6px; height: 6px; background: var(--red);
+  border-radius: 50%; margin-right: 8px; box-shadow: 0 0 8px var(--red);
+  animation: blink 1.2s steps(2) infinite;
+}
+
+/* ---------- FX OVERLAY (scanlines, grain, vignette) ---------- */
+.fx-overlay {
+  position: fixed; inset: 0; z-index: 70; pointer-events: none;
+}
+.scanlines {
+  position: absolute; inset: 0; opacity: .12;
+  background: repeating-linear-gradient(
+    to bottom,
+    transparent 0,
+    transparent 2px,
+    rgba(0,229,255,.18) 3px,
+    transparent 4px
+  );
+  mix-blend-mode: screen;
+}
+.vignette {
+  position: absolute; inset: 0;
+  background: radial-gradient(ellipse at center, transparent 50%, rgba(0,0,0,.85) 100%);
+}
+.grain {
+  position: absolute; inset: -50%;
+  opacity: .08;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.95' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)' opacity='.7'/></svg>");
+  animation: grainmove 1.6s steps(4) infinite;
+  mix-blend-mode: overlay;
+}
+@keyframes grainmove {
+  0% { transform: translate(0,0); }
+  25% { transform: translate(-3%, 2%); }
+  50% { transform: translate(2%, -3%); }
+  75% { transform: translate(-2%, -2%); }
+}
+.aberration {
+  position: absolute; inset: 0;
+  background: radial-gradient(ellipse at center, transparent 60%, rgba(255,45,146,.06) 100%);
+  mix-blend-mode: screen;
+}
+
+/* ---------- SCROLL INDICATOR ---------- */
+.scroll-cue {
+  position: fixed; right: 28px; top: 50%; transform: translateY(-50%);
+  display: flex; flex-direction: column; align-items: center; gap: 10px;
+  z-index: 65; pointer-events: none;
+}
+.scroll-cue .label {
+  writing-mode: vertical-rl; transform: rotate(180deg);
+  font-size: 9px; letter-spacing: .4em; color: var(--dim);
+  text-transform: uppercase;
+}
+.scroll-cue .track {
+  width: 1px; height: 80px; background: rgba(0,229,255,.2); position: relative;
+  overflow: hidden;
+}
+.scroll-cue .track::after {
+  content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 30%;
+  background: linear-gradient(180deg, transparent, var(--cyan));
+  animation: scrolldot 1.8s ease-in-out infinite;
+}
+@keyframes scrolldot {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(330%); }
+}

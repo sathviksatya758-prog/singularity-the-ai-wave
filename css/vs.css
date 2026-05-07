@@ -1,0 +1,57 @@
+/* =====================================================
+   VS — AI vs Humanity comparison section
+   ===================================================== */
+
+.vs-section { padding: 120px 6vw; }
+.vs-grid {
+  display: grid; grid-template-columns: 1fr auto 1fr; gap: 0;
+  margin-top: 60px;
+  border: 1px solid rgba(0,229,255,.18);
+  background: linear-gradient(180deg, rgba(5,8,21,.6), rgba(2,3,10,.6));
+  backdrop-filter: blur(8px);
+}
+.vs-side { padding: 50px 44px; position: relative; }
+.vs-divider {
+  width: 1px; background: linear-gradient(180deg, transparent, var(--cyan), transparent);
+  position: relative;
+}
+.vs-divider::before {
+  content: 'VS';
+  position: absolute; top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: var(--display); font-weight: 800; font-size: 14px;
+  color: var(--cyan); background: var(--bg);
+  padding: 18px 8px; border: 1px solid var(--cyan);
+  letter-spacing: .15em;
+  box-shadow: 0 0 24px rgba(0,229,255,.5);
+}
+.vs-side .vs-label {
+  font-family: var(--display); font-weight: 700; font-size: 13px;
+  letter-spacing: .4em; margin-bottom: 12px; text-transform: uppercase;
+}
+.vs-human .vs-label { color: var(--gold); }
+.vs-ai .vs-label { color: var(--cyan); }
+.vs-side h3 {
+  font-family: var(--display); font-weight: 700; font-size: 36px;
+  text-transform: uppercase; letter-spacing: .04em; line-height: 1;
+  margin-bottom: 24px;
+}
+.vs-human h3 { color: #fff; }
+.vs-ai h3 {
+  background: linear-gradient(180deg, #fff, var(--cyan));
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.vs-side ul { list-style: none; }
+.vs-side ul li {
+  display: flex; gap: 14px; padding: 14px 0;
+  border-bottom: 1px dashed rgba(0,229,255,.1);
+  font-family: var(--serif); font-style: italic; font-size: 16px;
+  color: #c8d4e8;
+}
+.vs-side ul li:last-child { border-bottom: 0; }
+.vs-side ul li .t {
+  font-family: var(--mono); font-style: normal; font-size: 9px;
+  letter-spacing: .25em; color: var(--cyan); text-transform: uppercase;
+  min-width: 56px; padding-top: 4px;
+}
+.vs-human ul li .t { color: var(--gold); }

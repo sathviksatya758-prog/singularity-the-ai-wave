@@ -1,0 +1,46 @@
+/* =====================================================
+   WOW — singularity pinned moment
+   ===================================================== */
+
+.wow {
+  position: relative; height: 200vh;
+  padding: 0 6vw;
+}
+.wow-pin {
+  position: sticky; top: 0; height: 100vh;
+  display: flex; align-items: center; justify-content: center;
+  flex-direction: column;
+}
+.wow-eyebrow {
+  font-family: var(--mono); font-size: 10px; letter-spacing: .5em;
+  color: var(--cyan); text-transform: uppercase; margin-bottom: 24px;
+  text-shadow: 0 0 12px var(--cyan);
+}
+.wow-title {
+  font-family: var(--display); font-weight: 800;
+  font-size: clamp(56px, 11vw, 200px);
+  line-height: .9; text-align: center;
+  text-transform: uppercase;
+  background: linear-gradient(180deg, #ffffff 0%, var(--cyan) 50%, var(--violet) 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  filter: drop-shadow(0 0 40px rgba(0,229,255,.5));
+  letter-spacing: -.02em;
+}
+.wow-sub {
+  margin-top: 28px;
+  font-family: var(--serif); font-style: italic; font-weight: 300;
+  font-size: clamp(18px, 1.6vw, 24px);
+  color: #b8c8e0; text-align: center; max-width: 680px;
+  line-height: 1.5;
+}
+.wow-readout {
+  margin-top: 40px;
+  display: flex; gap: 36px; flex-wrap: wrap; justify-content: center;
+  font-family: var(--mono); font-size: 10px;
+  letter-spacing: .3em; color: var(--dim); text-transform: uppercase;
+}
+.wow-readout div { display: flex; gap: 10px; align-items: center; }
+.wow-readout div::before {
+  content: ''; width: 6px; height: 6px; background: var(--cyan); border-radius: 50%;
+  box-shadow: 0 0 8px var(--cyan);
+}

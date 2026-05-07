@@ -1,0 +1,59 @@
+/* =====================================================
+   TIMELINE — AI history timeline
+   ===================================================== */
+
+.timeline {
+  position: relative; padding: 120px 6vw;
+  border-top: 1px solid rgba(0,229,255,.1);
+}
+.timeline-track {
+  position: relative; margin-top: 60px;
+  padding-left: 80px;
+}
+.timeline-line {
+  position: absolute; left: 30px; top: 0; bottom: 0;
+  width: 1px; background: linear-gradient(180deg, transparent, var(--cyan), var(--violet), transparent);
+}
+.timeline-progress {
+  position: absolute; left: 30px; top: 0;
+  width: 1px; background: linear-gradient(180deg, var(--cyan), white);
+  box-shadow: 0 0 12px var(--cyan); height: 0;
+}
+.tl-item {
+  position: relative; padding: 36px 0 36px 60px;
+  opacity: .35; transition: opacity .6s ease;
+}
+.tl-item.active { opacity: 1; }
+.tl-item::before {
+  content: ''; position: absolute; left: -32px; top: 46px;
+  width: 12px; height: 12px; border-radius: 50%;
+  background: var(--bg); border: 1px solid var(--cyan);
+  box-shadow: 0 0 0 4px var(--bg), 0 0 16px rgba(0,229,255,.4);
+  transition: background .4s, box-shadow .4s, transform .4s;
+}
+.tl-item.active::before {
+  background: var(--cyan);
+  box-shadow: 0 0 0 4px var(--bg), 0 0 24px var(--cyan);
+  transform: scale(1.3);
+}
+.tl-item .yr {
+  font-family: var(--display); font-weight: 700;
+  font-size: clamp(36px, 4.5vw, 64px);
+  background: linear-gradient(180deg, var(--cyan), var(--violet));
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  letter-spacing: .02em; line-height: 1; margin-bottom: 12px;
+}
+.tl-item .era {
+  font-family: var(--mono); font-size: 10px; letter-spacing: .35em;
+  color: var(--dim); text-transform: uppercase; margin-bottom: 14px;
+}
+.tl-item h4 {
+  font-family: var(--display); font-weight: 600; font-size: 22px;
+  letter-spacing: .08em; color: var(--ink); text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.tl-item p {
+  font-family: var(--serif); font-style: italic; font-weight: 300;
+  font-size: 17px; line-height: 1.55; color: #a8b8d0;
+  max-width: 620px;
+}

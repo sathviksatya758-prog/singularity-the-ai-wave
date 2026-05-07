@@ -1,0 +1,31 @@
+/* =====================================================
+   RESPONSIVE — mobile / tablet breakpoints
+   ===================================================== */
+
+@media (max-width: 900px) {
+  html, body { cursor: auto; }
+  .cursor, .cursor-ring, .scroll-cue { display: none; }
+  .hud-top .nav { display: none; }
+
+  .hero-cards {
+    position: static; transform: none; width: 100%; margin-top: 50px;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .eco-card { grid-column: span 12; }
+  .eco-stats { grid-template-columns: 1fr 1fr; }
+
+  .f-large, .f-tall, .f-wide, .f-small { grid-column: span 12; min-height: 280px; }
+
+  .vs-grid { grid-template-columns: 1fr; }
+  .vs-divider {
+    width: 100%; height: 1px;
+    background: linear-gradient(90deg, transparent, var(--cyan), transparent);
+  }
+  .vs-divider::before { left: 50%; top: 50%; }
+
+  .timeline-track { padding-left: 50px; }
+  .timeline-line, .timeline-progress { left: 12px; }
+  .tl-item { padding-left: 32px; }
+  .tl-item::before { left: -22px; }
+}
